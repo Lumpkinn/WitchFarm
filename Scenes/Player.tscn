@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://cwnbpd0r76rlh"]
+
+[ext_resource type="Script" uid="uid://db0xpowx03o2i" path="res://Scripts/player.gd" id="1_rpqav"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_v2jr1"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_k5h4w"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_v2jr1"]
+height = 1.0
+radius = 1.6494141
+
+[node name="PlayerChar" type="CharacterBody3D" unique_id=938691187]
+script = ExtResource("1_rpqav")
+
+[node name="PlayerCollision" type="CollisionShape3D" parent="." unique_id=1115663050]
+shape = SubResource("CapsuleShape3D_v2jr1")
+
+[node name="PlayerPlaceholder" type="MeshInstance3D" parent="." unique_id=1136642541]
+mesh = SubResource("CapsuleMesh_k5h4w")
+
+[node name="InteractArea" type="Area3D" parent="." unique_id=1451782212]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractArea" unique_id=618240086]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+shape = SubResource("CylinderShape3D_v2jr1")
+
+[connection signal="area_shape_entered" from="InteractArea" to="." method="_on_interact_area_area_shape_entered"]
