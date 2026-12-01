@@ -1,3 +1,4 @@
 extends Node
-enum PlayerState {Jump, Falling, inAction, Sprinting, walking, idle}
-enum growState {sprout, seedling, grown}
+enum PlayerState {JUMP, FALLING, INACTION, SPRINTING, WALKING, IDLE}
+enum growState {SPROUT, SEEDLING, GROWN}
+enum PlayerAction {NONE ,WATER, PLANT, HARVEST}

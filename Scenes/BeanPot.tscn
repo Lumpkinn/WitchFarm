@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://dey40bif6kyxp"]
+
+[ext_resource type="Script" uid="uid://c58gd81oveous" path="res://Scenes/bean_pot.gd" id="1_6minj"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_v2jr1"]
+height = 1.9291992
+radius = 0.9760742
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_v2jr1"]
+top_radius = 0.93603516
+bottom_radius = 0.93603516
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_1bbog"]
+radius = 1.3813477
+
+[node name="BeanPots" type="Node3D" unique_id=2141590367]
+script = ExtResource("1_6minj")
+
+[node name="RigidBody3D" type="RigidBody3D" parent="." unique_id=1651921400]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.03540039, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RigidBody3D" unique_id=626454612]
+shape = SubResource("CylinderShape3D_v2jr1")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="RigidBody3D" unique_id=381334778]
+mesh = SubResource("CylinderMesh_v2jr1")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1569442223]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1822425429]
+shape = SubResource("CylinderShape3D_1bbog")

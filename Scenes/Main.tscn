@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://ce8ojyn4odlxg"]
 
+[ext_resource type="PackedScene" uid="uid://cyifpm83cylr4" path="res://Scenes/Bean.tscn" id="1_idj7w"]
 [ext_resource type="PackedScene" uid="uid://cwnbpd0r76rlh" path="res://Scenes/Player.tscn" id="1_r150o"]
 
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_c1w88"]
@@ -7,23 +8,30 @@ data = PackedVector3Array(-0.3535534, -0.45159912, -0.35355335, -0.5, -0.4515991
 
 [node name="Node3D" type="Node3D" unique_id=1717157460]
 
-[node name="Camera3D" type="Camera3D" parent="." unique_id=1369949772]
+[node name="CropArea" parent="." unique_id=425864156 instance=ExtResource("1_idj7w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.39220142, 1.8457274)
+
+[node name="Envi" type="Node" parent="." unique_id=527380280]
+
+[node name="Camera3D" type="Camera3D" parent="Envi" unique_id=1369949772]
 transform = Transform3D(0.9999664, -0.0034290839, 0.00745053, 0, 0.90840524, 0.4180908, -0.008201769, -0.41807672, 0.9083747, 0, 1.7915081, 3.5426564)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1835144645]
+[node name="StaticBody3D" type="StaticBody3D" parent="Envi" unique_id=1835144645]
 transform = Transform3D(18.820133, 0, 0, 0, 1, 0, 0, 0, 16.017054, 0, -0.5484009, 0)
 
-[node name="CSGCylinder3D" type="CSGCylinder3D" parent="StaticBody3D" unique_id=55328838]
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="Envi/StaticBody3D" unique_id=55328838]
 transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 0, 0, 0)
 height = 0.90319824
 
-[node name="CSGBakedCollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1195019779]
+[node name="CSGBakedCollisionShape3D" type="CollisionShape3D" parent="Envi/StaticBody3D" unique_id=1195019779]
 transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 0, 0, 0)
 shape = SubResource("ConcavePolygonShape3D_c1w88")
+
+[node name="SpotLight3D" type="SpotLight3D" parent="Envi" unique_id=430653816]
+transform = Transform3D(1, 0, 0, 0, -0.004800836, 0.9999885, 0, -0.9999885, -0.004800836, 0, 9.865071, 0)
+spot_range = 13.327646
 
 [node name="PlayerChar" parent="." unique_id=938691187 instance=ExtResource("1_r150o")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0061946, 0)
 
-[node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=430653816]
-transform = Transform3D(1, 0, 0, 0, -0.004800836, 0.9999885, 0, -0.9999885, -0.004800836, 0, 9.865071, 0)
-spot_range = 13.327646
+[connection signal="inWateringDistance" from="CropArea" to="PlayerChar" method="_on_crop_area_in_watering_distance"]
