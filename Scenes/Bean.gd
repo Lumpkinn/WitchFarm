@@ -1,12 +1,10 @@
 extends Area3D
-#TODO: Create Sprites for different types of crops, and handle them
+#TODO: how to handle the incrementally growing beanstalk
 #TODO: Handle Interacting with crops
 
 #States for the type of crop, and how far along they are.
-enum cropType {corn, tomato, berry, lettuce, radish}
-var cropState = cropType.corn
-enum growState {sprout, seedling, grown}
-var grow = growState.sprout
+
+var grow = Globals.growState.sprout
 
 #Variables
 @export var timeToGrow = 300
@@ -31,9 +29,9 @@ func _process(delta: float) -> void:
 
 func nextGrowState() -> void:
 	print("Grow")
-	if grow == growState.seedling:
-		grow = growState.grown
+	if grow == Globals.growState.seedling:
+		grow = Globals.growState.grown
 		startTime()
-	if grow == growState.sprout:
-		grow = growState.seedling
+	if grow == Globals.growState.sprout:
+		grow = Globals.growState.seedling
 		startTime()

@@ -5,34 +5,41 @@ var Interactable: bool = false
 #TODO: Work with interactable stuff, add in the animations
 
 #State machine for player
-enum PlayerState {Jump, Falling, inAction, Sprinting, walking, idle}
-var state :PlayerState = PlayerState.idle
+
+var state = Globals.PlayerState.idle
 
 func _physics_process(delta: float) -> void:
 	if not is_on_floor():
-		state = PlayerState.Falling
+		state = Globals.PlayerState.Falling
 		velocity += get_gravity() * delta
 	else:
-		state = PlayerState.idle
-	if state == PlayerState.walking:
+		state = Globals.PlayerState.idle
+	if state == Globals.PlayerState.walking:
 		PlayerSpeed = 5.0
 
-
-#Crouch and sprint code
-	if Input.is_action_just_pressed("Sprint") and state != PlayerState.Jump:
-		state = PlayerState.Sprinting
+#Sprint code
+	if Input.is_action_just_pressed("Sprint") and state != Globals.PlayerState.Jump:
+		state = Globals.PlayerState.Sprinting
 		PlayerSpeed = PlayerSpeed * 1.3
-
+#Jump Code
 	if Input.is_action_just_pressed("Jump") and is_on_floor():
-		state = PlayerState.Jump
+		state = Globals.PlayerState.Jump
 		velocity.y = JUMP_VELOCITY
+	
+#Plant code
+	if Input.is_action_just_pressed("Plant"):
+		print("Planting bean")
+#interact code
+#TODO: how will this be handled? multiple tools, or will we have a seperate statemachine that'll determine what action to take?
+	if Input.is_action_just_pressed("Interact"):
+		print("Interacting")
 	#Handles movement
 	var input_dir := Input.get_vector("Left", "Right", "Up", "Down")
 	var direction := (transform.basis * Vector3(input_dir.x, 0, input_dir.y)).normalized()
 	#Moves or stops player
 	if direction:
-		if state != PlayerState.Sprinting:
-			state = PlayerState.walking
+		if state != Globals.PlayerState.Sprinting:
+			state = Globals.PlayerState.walking
 		velocity.x = direction.x * PlayerSpeed
 		velocity.z = direction.z * PlayerSpeed
 	else:

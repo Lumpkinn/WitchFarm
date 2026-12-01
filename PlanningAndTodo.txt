@@ -1,0 +1,6 @@
+Idea: grow beans to travel up higher and higher over time
+
+Todo:
+	handle bean growing
+	crop collision
+	

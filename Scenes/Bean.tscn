@@ -1,17 +1,17 @@
 [gd_scene format=3 uid="uid://cyifpm83cylr4"]
 
-[ext_resource type="Script" uid="uid://b4aths0isnf0v" path="res://Scenes/crop.gd" id="1_dmuak"]
-[ext_resource type="Texture2D" uid="uid://cria2lcss0q8d" path="res://Assets/icon.svg" id="1_iww4e"]
+[ext_resource type="Script" uid="uid://b4aths0isnf0v" path="res://Scenes/Bean.gd" id="1_na7xl"]
+[ext_resource type="Texture2D" uid="uid://cria2lcss0q8d" path="res://Assets/icon.svg" id="2_610q4"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_gntrk"]
 radius = 0.78086424
 
 [node name="CropArea" type="Area3D" unique_id=425864156]
-script = ExtResource("1_dmuak")
+script = ExtResource("1_na7xl")
 
 [node name="CropCollision" type="CollisionShape3D" parent="." unique_id=1438638851]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.00015258789, 0)
 shape = SubResource("SphereShape3D_gntrk")
 
 [node name="CropPlaceholder" type="Sprite3D" parent="." unique_id=1141239559]
-texture = ExtResource("1_iww4e")
+texture = ExtResource("2_610q4")
