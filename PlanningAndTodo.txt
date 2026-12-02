@@ -1,7 +1,12 @@
 Idea: grow beans to travel up higher and higher over time.
 Beans will only grow in special cloud pots that you can find while you climb the beanstalk. you start with 3.
-
+Feed beans to guy, guy gives you stuff, like props for your garden, fertilizer, etc.
+Add in tutorial book?
+What's going in settings?
+	Prob: capped fps, volume, gamma, maybe allow them to mess with grow time? rebinding controls
 Todo:
 	handle bean growing
 	crop collision
-	
+	Handle making the pots not interactable after planting, maybe replace it entirely with the plant, and add in a pot model below it?
+	Handle making watering the plant actually do something.
+	fix input with camera positioning. 

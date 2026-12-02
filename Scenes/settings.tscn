@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://curmxv1s6rx8w"]
+
+[ext_resource type="Theme" uid="uid://dr5v2wnb757t0" path="res://Resources/FarmTheme.tres" id="1_4geyq"]
+
+[node name="Settings" type="Control" unique_id=444075267]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TabBar" type="TabBar" parent="." unique_id=411722066]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 31.0
+grow_horizontal = 2
+theme = ExtResource("1_4geyq")
+theme_override_font_sizes/font_size = 16
+current_tab = 2
+max_tab_width = 120
+scroll_to_selected = false
+tab_count = 3
+tab_0/title = "Performance"
+tab_0/tooltip = "Some stuff to help you run the game!"
+tab_1/title = "Volume"
+tab_1/tooltip = "Not too loud now!"
+tab_2/title = "Misc."
+tab_2/tooltip = "Other stuff"

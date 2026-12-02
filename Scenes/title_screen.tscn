@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://c0d8cljg1eydw"]
+
+[ext_resource type="Theme" uid="uid://dr5v2wnb757t0" path="res://Resources/FarmTheme.tres" id="1_klylv"]
+[ext_resource type="Script" uid="uid://q0c2tlu25f2m" path="res://Scenes/title_screen.gd" id="1_p3fck"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_xk8bl"]
+font_size = 56
+font_color = Color(0.6624, 0.96, 0.6624, 1)
+outline_size = 5
+outline_color = Color(0.46, 0.30973333, 0.27600002, 1)
+
+[node name="TitleScreen" type="Control" unique_id=2128050536]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_p3fck")
+
+[node name="Label" type="Label" parent="." unique_id=517937499]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -97.0
+offset_top = 85.0
+offset_right = 98.0
+offset_bottom = 129.0
+grow_horizontal = 2
+theme = ExtResource("1_klylv")
+theme_override_font_sizes/font_size = 56
+text = "IdleFarm"
+label_settings = SubResource("LabelSettings_xk8bl")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1670059164]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -51.0
+offset_top = 124.0
+offset_right = 52.0
+offset_bottom = 222.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_klylv")
+
+[node name="Start" type="Button" parent="VBoxContainer" unique_id=1305263872]
+layout_mode = 2
+text = "Start
+"
+
+[node name="Settings" type="Button" parent="VBoxContainer" unique_id=1599111712]
+layout_mode = 2
+text = "Settings
+"
+
+[node name="Exit" type="Button" parent="VBoxContainer" unique_id=621141456]
+layout_mode = 2
+text = "Exit
+"
+
+[connection signal="pressed" from="VBoxContainer/Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="VBoxContainer/Settings" to="." method="_on_settings_pressed"]
+[connection signal="pressed" from="VBoxContainer/Exit" to="." method="_on_exit_pressed"]
