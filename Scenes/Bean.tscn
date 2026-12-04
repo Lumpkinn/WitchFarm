@@ -1,10 +1,55 @@
 [gd_scene format=3 uid="uid://cyifpm83cylr4"]
 
 [ext_resource type="Script" uid="uid://b4aths0isnf0v" path="res://Scripts/Bean.gd" id="1_na7xl"]
-[ext_resource type="Texture2D" uid="uid://cria2lcss0q8d" path="res://Assets/icon.svg" id="2_610q4"]
+[ext_resource type="Texture2D" uid="uid://dxecsi71rxpio" path="res://Assets/Sprites/BeanSeedling.png" id="2_610q4"]
+[ext_resource type="Texture2D" uid="uid://dqmfcfe5e217v" path="res://Assets/Sprites/BeanSprout-Sheet.png" id="2_na7xl"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_gntrk"]
 radius = 1.0802121
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_610q4"]
+atlas = ExtResource("2_na7xl")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qrhl0"]
+atlas = ExtResource("2_na7xl")
+region = Rect2(128, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k26m1"]
+atlas = ExtResource("2_na7xl")
+region = Rect2(256, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2uyar"]
+atlas = ExtResource("2_na7xl")
+region = Rect2(384, 0, 128, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hjava"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_610q4")
+}],
+"loop": 1,
+"name": &"BeanSeedling",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_610q4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qrhl0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k26m1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2uyar")
+}],
+"loop": 1,
+"name": &"SproutIdle",
+"speed": 5.0
+}]
 
 [node name="CropArea" type="Area3D" unique_id=425864156]
 script = ExtResource("1_na7xl")
@@ -13,7 +58,8 @@ script = ExtResource("1_na7xl")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.00015258789, 0)
 shape = SubResource("SphereShape3D_gntrk")
 
-[node name="CropPlaceholder" type="Sprite3D" parent="." unique_id=1141239559]
-texture = ExtResource("2_610q4")
+[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="." unique_id=1489873623]
+sprite_frames = SubResource("SpriteFrames_hjava")
+animation = &"BeanSeedling"
 
 [connection signal="area_entered" from="." to="." method="_on_area_entered"]

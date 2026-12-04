@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://dok348f1mhqb2"]
+
+[ext_resource type="Script" uid="uid://25xfckwns6u5" path="res://Scripts/cart.gd" id="1_s4t62"]
+[ext_resource type="PackedScene" uid="uid://b4yf4a15ibvbh" path="res://Assets/Models/BeanCrate.blend" id="2_ovega"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_k5h4w"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hmobm"]
+
+[node name="Cart" type="Node3D" unique_id=1882602564]
+script = ExtResource("1_s4t62")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=593574165]
+
+[node name="BeanCrate" parent="StaticBody3D" unique_id=63103133 instance=ExtResource("2_ovega")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=2135317373]
+transform = Transform3D(11.340624, 0, 0, 0, 5.709915, 0, 0, 0, 10.3887005, 0, 0, 0)
+shape = SubResource("BoxShape3D_k5h4w")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=151029527]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=40485137]
+transform = Transform3D(23.352877, 0, 0, 0, 7.7387943, 0, 0, 0, 18.56371, 0, 0, 0)
+shape = SubResource("BoxShape3D_hmobm")
+
+[connection signal="area_entered" from="Area3D" to="." method="_on_area_3d_area_entered"]

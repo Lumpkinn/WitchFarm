@@ -2,13 +2,13 @@
 
 importer="font_data_dynamic"
 type="FontFile"
-uid="uid://ce8k3agtb27y3"
-path="res://.godot/imported/Olivier-Regular.otf-5572aaed8e197038d5d290dc2ff6ceb5.fontdata"
+uid="uid://dyvfv4djcfadw"
+path="res://.godot/imported/CartoonistSans-Regular.ttf-049b3cb994b573a58bd707644d2d836a.fontdata"
 
 [deps]
 
-source_file="res://Assets/Olivier-Regular.otf"
-dest_files=["res://.godot/imported/Olivier-Regular.otf-5572aaed8e197038d5d290dc2ff6ceb5.fontdata"]
+source_file="res://Assets/Fonts/CartoonistSans-Regular.ttf"
+dest_files=["res://.godot/imported/CartoonistSans-Regular.ttf-049b3cb994b573a58bd707644d2d836a.fontdata"]
 
 [params]
 

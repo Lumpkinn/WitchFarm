@@ -11,9 +11,11 @@ config_version=5
 [application]
 
 config/name="IdleFarm"
+config/version="v0.01"
 run/main_scene="uid://ce8ojyn4odlxg"
 config/features=PackedStringArray("4.7", "Forward Plus")
-config/icon="res://Assets/icon.svg"
+boot_splash/show_image=false
+config/icon="uid://divhoq2tyx6t1"
 
 [autoload]
 

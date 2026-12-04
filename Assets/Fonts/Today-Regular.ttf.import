@@ -2,13 +2,13 @@
 
 importer="font_data_dynamic"
 type="FontFile"
-uid="uid://cowe70rtny4gq"
-path="res://.godot/imported/CartoonistSans-Regular.otf-7c7c808ec135df8ba21cc46bf9b5dee9.fontdata"
+uid="uid://dcsvc2yro64qv"
+path="res://.godot/imported/Today-Regular.ttf-33d90f48e3445be65edbdb3fe017a070.fontdata"
 
 [deps]
 
-source_file="res://Assets/CartoonistSans-Regular.otf"
-dest_files=["res://.godot/imported/CartoonistSans-Regular.otf-7c7c808ec135df8ba21cc46bf9b5dee9.fontdata"]
+source_file="res://Assets/Fonts/Today-Regular.ttf"
+dest_files=["res://.godot/imported/Today-Regular.ttf-33d90f48e3445be65edbdb3fe017a070.fontdata"]
 
 [params]
 

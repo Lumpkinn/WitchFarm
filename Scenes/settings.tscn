@@ -10,21 +10,64 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="TabBar" type="TabBar" parent="." unique_id=411722066]
+[node name="TabContainer" type="TabContainer" parent="." unique_id=621975730]
 layout_mode = 1
 anchors_preset = 10
 anchor_right = 1.0
 offset_bottom = 31.0
 grow_horizontal = 2
 theme = ExtResource("1_4geyq")
-theme_override_font_sizes/font_size = 16
-current_tab = 2
-max_tab_width = 120
-scroll_to_selected = false
-tab_count = 3
-tab_0/title = "Performance"
-tab_0/tooltip = "Some stuff to help you run the game!"
-tab_1/title = "Volume"
-tab_1/tooltip = "Not too loud now!"
-tab_2/title = "Misc."
-tab_2/tooltip = "Other stuff"
+current_tab = 1
+
+[node name="Performance" type="Panel" parent="TabContainer" unique_id=1510386443]
+visible = false
+layout_mode = 2
+theme = ExtResource("1_4geyq")
+metadata/_tab_index = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TabContainer/Performance" unique_id=1494995216]
+visible = false
+layout_mode = 0
+offset_right = 416.0
+offset_bottom = 80.0
+
+[node name="Label2" type="Label" parent="TabContainer/Performance/VBoxContainer" unique_id=1532910361]
+layout_mode = 2
+text = "Gamma"
+
+[node name="HSlider2" type="HSlider" parent="TabContainer/Performance/VBoxContainer" unique_id=575570574]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="TabContainer/Performance/VBoxContainer" unique_id=1506087888]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Volume" type="Panel" parent="TabContainer" unique_id=1607435790]
+layout_mode = 2
+metadata/_tab_index = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TabContainer/Volume" unique_id=197337362]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="TabContainer/Volume/VBoxContainer" unique_id=694001182]
+layout_mode = 2
+text = "Volume"
+
+[node name="HSlider" type="HSlider" parent="TabContainer/Volume/VBoxContainer" unique_id=364419132]
+layout_mode = 2
+
+[node name="Misc" type="Panel" parent="TabContainer" unique_id=2082460123]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TabContainer/Misc" unique_id=424726563]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="TabContainer/Misc/VBoxContainer" unique_id=1873108656]
+layout_mode = 2
+text = "Rebind Keys"

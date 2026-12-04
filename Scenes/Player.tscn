@@ -11,6 +11,7 @@ height = 1.0
 radius = 1.6494141
 
 [node name="PlayerChar" type="CharacterBody3D" unique_id=938691187]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
 script = ExtResource("1_rpqav")
 
 [node name="PlayerCollision" type="CollisionShape3D" parent="." unique_id=1115663050]
@@ -24,5 +25,14 @@ mesh = SubResource("CapsuleMesh_k5h4w")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="InteractArea" unique_id=618240086]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
 shape = SubResource("CylinderShape3D_v2jr1")
+
+[node name="CameraPivot" type="Node3D" parent="." unique_id=858343570]
+transform = Transform3D(0.9999664, -0.0034290839, 0.00745053, 0, 0.90840524, 0.4180908, -0.008201769, -0.41807672, 0.9083747, 0, 0, 0)
+
+[node name="PivotPoint" type="SpringArm3D" parent="CameraPivot" unique_id=619477865]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.07455344, 0.82176685, 10.38434)
+
+[node name="PlayerCharacter" type="Camera3D" parent="CameraPivot/PivotPoint" unique_id=81401897]
+transform = Transform3D(1, -9.574392e-05, 0.00018303236, 8.636154e-05, 0.99871945, 0.05059111, -0.00018764194, -0.05059105, 0.9987195, -0.26484275, 31.154186, 49.884132)
 
 [connection signal="area_shape_entered" from="InteractArea" to="." method="_on_interact_area_area_shape_entered"]

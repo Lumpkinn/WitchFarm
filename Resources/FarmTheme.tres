@@ -1,7 +1,7 @@
 [gd_resource type="Theme" format=3 uid="uid://dr5v2wnb757t0"]
 
-[ext_resource type="FontFile" uid="uid://cowe70rtny4gq" path="res://Assets/CartoonistSans-Regular.otf" id="1_3osqt"]
-[ext_resource type="FontFile" uid="uid://4lm31xovkgnm" path="res://Assets/Olivier-Regular.ttf" id="2_lnwcf"]
+[ext_resource type="FontFile" uid="uid://cowe70rtny4gq" path="res://Assets/Fonts/CartoonistSans-Regular.otf" id="1_3osqt"]
+[ext_resource type="FontFile" uid="uid://4lm31xovkgnm" path="res://Assets/Fonts/Olivier-Regular.ttf" id="2_lnwcf"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qpl21"]
 bg_color = Color(0.11372549, 0.38039216, 0.5411765, 1)
@@ -53,6 +53,18 @@ bg_color = Color(0.40489265, 0.6077029, 0.8844569, 1)
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hjava"]
 bg_color = Color(0.057785854, 0.23921272, 0.3486116, 1)
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lnwcf"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xk8bl"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ftmlb"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qu2ls"]
+bg_color = Color(0.33169132, 0.5420313, 0.67788035, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oewoe"]
+bg_color = Color(0.11384206, 0.3790295, 0.5395536, 1)
+
 [resource]
 Button/colors/font_color = Color(0.722844, 0.94247, 0.7284356, 1)
 Button/colors/font_disabled_color = Color(0, 0.39967257, 0.028297223, 0.5019608)
@@ -81,3 +93,12 @@ TabBar/styles/tab_focus = SubResource("StyleBoxFlat_v2jr1")
 TabBar/styles/tab_hovered = SubResource("StyleBoxFlat_k5h4w")
 TabBar/styles/tab_selected = SubResource("StyleBoxFlat_1bbog")
 TabBar/styles/tab_unselected = SubResource("StyleBoxFlat_hjava")
+TabContainer/colors/font_outline_color = Color(0, 0, 0, 1)
+TabContainer/colors/font_selected_color = Color(0.95, 0.95, 0.95, 1)
+TabContainer/font_sizes/font_size = 20
+TabContainer/fonts/font = ExtResource("1_3osqt")
+TabContainer/styles/panel = SubResource("StyleBoxFlat_lnwcf")
+TabContainer/styles/tab_focus = SubResource("StyleBoxFlat_xk8bl")
+TabContainer/styles/tab_hovered = SubResource("StyleBoxFlat_ftmlb")
+TabContainer/styles/tab_selected = SubResource("StyleBoxFlat_qu2ls")
+TabContainer/styles/tab_unselected = SubResource("StyleBoxFlat_oewoe")

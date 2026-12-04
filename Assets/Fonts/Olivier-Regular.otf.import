@@ -2,13 +2,13 @@
 
 importer="font_data_dynamic"
 type="FontFile"
-uid="uid://cilp3am656ndt"
-path="res://.godot/imported/Today-Regular.otf-8b7054df3a1eb2ad0373acc65fa9733e.fontdata"
+uid="uid://ce8k3agtb27y3"
+path="res://.godot/imported/Olivier-Regular.otf-9a4c0a7d61dcda2d398d422cbcc3b016.fontdata"
 
 [deps]
 
-source_file="res://Assets/Today-Regular.otf"
-dest_files=["res://.godot/imported/Today-Regular.otf-8b7054df3a1eb2ad0373acc65fa9733e.fontdata"]
+source_file="res://Assets/Fonts/Olivier-Regular.otf"
+dest_files=["res://.godot/imported/Olivier-Regular.otf-9a4c0a7d61dcda2d398d422cbcc3b016.fontdata"]
 
 [params]
 
