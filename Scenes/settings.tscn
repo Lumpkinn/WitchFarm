@@ -17,10 +17,9 @@ anchor_right = 1.0
 offset_bottom = 31.0
 grow_horizontal = 2
 theme = ExtResource("1_4geyq")
-current_tab = 1
+current_tab = 0
 
 [node name="Performance" type="Panel" parent="TabContainer" unique_id=1510386443]
-visible = false
 layout_mode = 2
 theme = ExtResource("1_4geyq")
 metadata/_tab_index = 0
@@ -43,6 +42,7 @@ layout_mode = 2
 size_flags_vertical = 3
 
 [node name="Volume" type="Panel" parent="TabContainer" unique_id=1607435790]
+visible = false
 layout_mode = 2
 metadata/_tab_index = 1
 

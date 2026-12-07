@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://b4aths0isnf0v" path="res://Scripts/Bean.gd" id="1_na7xl"]
 [ext_resource type="Texture2D" uid="uid://dxecsi71rxpio" path="res://Assets/Sprites/BeanSeedling.png" id="2_610q4"]
 [ext_resource type="Texture2D" uid="uid://dqmfcfe5e217v" path="res://Assets/Sprites/BeanSprout-Sheet.png" id="2_na7xl"]
+[ext_resource type="Texture2D" uid="uid://brrapawynnqxk" path="res://Assets/Sprites/GrownBeanPlant.png" id="2_qrhl0"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_gntrk"]
 radius = 1.0802121
@@ -25,6 +26,14 @@ region = Rect2(384, 0, 128, 128)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_hjava"]
 animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_qrhl0")
+}],
+"loop": 1,
+"name": &"BeanGrown",
+"speed": 5.0
+}, {
 "frames": [{
 "duration": 1.0,
 "texture": ExtResource("2_610q4")
@@ -60,6 +69,6 @@ shape = SubResource("SphereShape3D_gntrk")
 
 [node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="." unique_id=1489873623]
 sprite_frames = SubResource("SpriteFrames_hjava")
-animation = &"BeanSeedling"
+animation = &"BeanGrown"
 
 [connection signal="area_entered" from="." to="." method="_on_area_entered"]

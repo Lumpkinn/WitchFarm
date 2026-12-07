@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cnntmifjvaqt"]
+
+[ext_resource type="PackedScene" uid="uid://c1miaesdhfj2b" path="res://Assets/Models/PlantPot.blend" id="1_h2jav"]
+[ext_resource type="Texture2D" uid="uid://elrsgrgwtw0r" path="res://Assets/Models/textures/PlantPotTexture.aseprite (2).png" id="2_r17r6"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8vm7f"]
+albedo_texture = ExtResource("2_r17r6")
+
+[node name="PlantPot" unique_id=1236089929 instance=ExtResource("1_h2jav")]
+
+[node name="Cylinder" parent="." index="0" unique_id=1462400630]
+material_override = SubResource("StandardMaterial3D_8vm7f")

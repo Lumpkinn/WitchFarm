@@ -27,12 +27,13 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
 shape = SubResource("CylinderShape3D_v2jr1")
 
 [node name="CameraPivot" type="Node3D" parent="." unique_id=858343570]
-transform = Transform3D(0.9999664, -0.0034290839, 0.00745053, 0, 0.90840524, 0.4180908, -0.008201769, -0.41807672, 0.9083747, 0, 0, 0)
+transform = Transform3D(0.9999664, -0.0034290839, 0.00745053, 0, 0.90840524, 0.4180908, -0.008201769, -0.41807672, 0.9083747, 0, 2, 0)
 
 [node name="PivotPoint" type="SpringArm3D" parent="CameraPivot" unique_id=619477865]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.07455344, 0.82176685, 10.38434)
 
-[node name="PlayerCharacter" type="Camera3D" parent="CameraPivot/PivotPoint" unique_id=81401897]
-transform = Transform3D(1, -9.574392e-05, 0.00018303236, 8.636154e-05, 0.99871945, 0.05059111, -0.00018764194, -0.05059105, 0.9987195, -0.26484275, 31.154186, 49.884132)
+[node name="Camera3D" type="Camera3D" parent="CameraPivot/PivotPoint" unique_id=316781619]
+transform = Transform3D(0.4999832, 0.001703508, -0.0037303239, -0.0017145416, 0.49999493, -0.0014734864, 0.0037252656, 0.0014862418, 0.4999839, 0.043678, -2.0531607, -6.8071632)
+fov = 89.26673
 
 [connection signal="area_shape_entered" from="InteractArea" to="." method="_on_interact_area_area_shape_entered"]

@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://blukht2sjxoew"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_v2jr1"]
+radius = 4.638672
+
+[node name="Node3D" type="Node3D" unique_id=97332103]
+
+[node name="ViewingCams" type="Camera3D" parent="." unique_id=1947041105]
+
+[node name="Area3D" type="Area3D" parent="ViewingCams" unique_id=1465993436]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ViewingCams/Area3D" unique_id=1115343906]
+shape = SubResource("CylinderShape3D_v2jr1")

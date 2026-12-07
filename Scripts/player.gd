@@ -4,17 +4,18 @@ const JUMP_VELOCITY = 7.5
 var SprintBoost = 0
 var Interactable: bool = false
 
-#Camera
-@onready var pivot = $Envi/Node3D
-@onready var camera = $Envi/Node3D/PivotPoint/Camera3D
 
+@export_range(0.0, 1.0) var mouseSens = 0.01
+@export var tiltlimit = deg_to_rad(75)
 signal BeanPlanted
 signal beanharvested
+signal beansold
 #TODO: Work with interactable stuff, add in the animations
 
 #State machine for player
 var currentAction = Globals.PlayerAction.NONE
 var state = Globals.PlayerState.IDLE
+
 
 func _physics_process(delta: float) -> void:
 	if not is_on_floor():
@@ -37,7 +38,6 @@ func _physics_process(delta: float) -> void:
 		print("Planting bean")
 		
 #interact code
-#TODO: how will this be handled? multiple tools, or will we have a seperate statemachine that'll determine what action to take?
 	if Input.is_action_just_pressed("Interact"):
 		print("Interacting")
 		if currentAction == Globals.PlayerAction.WATER:
@@ -51,16 +51,14 @@ func _physics_process(delta: float) -> void:
 			beanharvested.emit()
 		elif currentAction == Globals.PlayerAction.SELL:
 			print("selling")
-			if Globals.beancount > 0:
-				Globals.beancount -= 1
-				#TODO: randomly throw out rewards to the player, and make sure to show the UI to the player constantly.
-			pass
+			beansold.emit()
 		else:
 			print("Nothing happened.")
-			
+		state = Globals.PlayerState.INACTION
+	
 	#Handles movement
 	var input_dir := Input.get_vector("Left", "Right", "Up", "Down")
-	var direction := (transform.basis * Vector3(input_dir.x, 0, input_dir.y)).normalized()
+	var direction: Vector3 = (transform.basis * Vector3(input_dir.x, 0, input_dir.y)).normalized()
 	#Moves or stops player
 	if direction:
 		if state != Globals.PlayerState.SPRINTING:
@@ -70,12 +68,10 @@ func _physics_process(delta: float) -> void:
 	else:
 		velocity.x = move_toward(velocity.x, 0, PLAYER_SPEED)
 		velocity.z = move_toward(velocity.z, 0, PLAYER_SPEED)
-
-
 	move_and_slide()
+
 #Interacting with objects.
 func _on_interact_area_area_shape_entered(_area_rid: RID, _area: Area3D, _area_shape_index: int, _local_shape_index: int) -> void:
-	#TODO: Get the specific Object that is in range, and allow player to interact with it. 
 	Interactable = true
 	state = Globals.PlayerState.INACTION
 
@@ -92,4 +88,8 @@ func _on_cart_sell_radius() -> void:
 	currentAction = Globals.PlayerAction.SELL
 
 func _on_crop_area_fully_grown() -> void:
-	pass # Replace with function body.
+	print("Harvest")
+	currentAction = Globals.PlayerAction.HARVEST
+
+func _on_crop_area_can_grow() -> void:
+	currentAction = Globals.PlayerAction.PLANT

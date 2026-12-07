@@ -5,11 +5,12 @@ Add in tutorial book?
 What's going in settings?
 	Prob: capped fps, volume, gamma, maybe allow them to mess with grow time? rebinding controls
 
-Models to make!
-cart
-player
+
+
 
 Todo:
-	handle bean growing
-	Handle making watering the plant actually do something.
-	fix input with camera positioning. 
+	handle bean harvesting
+	Handle making watering the plant actually do something. 
+	beans, and adding extra stuff after selling
+	selling state is not changed out of
+	

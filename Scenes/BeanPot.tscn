@@ -1,31 +1,32 @@
 [gd_scene format=3 uid="uid://dey40bif6kyxp"]
 
 [ext_resource type="Script" uid="uid://c58gd81oveous" path="res://Scripts/bean_pot.gd" id="1_6minj"]
-[ext_resource type="PackedScene" uid="uid://vkikecj464rv" path="res://Assets/Models/PlantPot.blend" id="2_lgoe7"]
+[ext_resource type="PackedScene" uid="uid://cnntmifjvaqt" path="res://Scenes/plant_pot.tscn" id="2_lgoe7"]
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_v2jr1"]
 height = 2.9240723
 radius = 1.5439453
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_1bbog"]
-radius = 2.1533203
+height = 4.026367
+radius = 4.121582
 
 [node name="BeanPots" type="Node3D" unique_id=2141590367]
 script = ExtResource("1_6minj")
 
-[node name="PlantPot" parent="." unique_id=1580964157 instance=ExtResource("2_lgoe7")]
-transform = Transform3D(0.73, 0, 0, 0, 0.73, 0, 0, 0, 0.73, 0, 0, 0)
+[node name="PlantPot2" parent="." unique_id=1236089929 instance=ExtResource("2_lgoe7")]
 
-[node name="StaticBody3D" type="StaticBody3D" parent="PlantPot" unique_id=143272171]
-transform = Transform3D(0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0)
+[node name="StaticBody3D" type="StaticBody3D" parent="PlantPot2" unique_id=143272171]
+transform = Transform3D(0.72999996, 0, 0, 0, 0.72999996, 0, 0, 0, 0.72999996, 0, 0, 0)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="PlantPot/StaticBody3D" unique_id=14527397]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="PlantPot2/StaticBody3D" unique_id=14527397]
 transform = Transform3D(0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0, 0.9999999, 0, -0.0072021186, 0)
 shape = SubResource("CylinderShape3D_v2jr1")
 
 [node name="PotArea" type="Area3D" parent="." unique_id=1569442223]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="PotArea" unique_id=1822425429]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.0131836, 0)
 shape = SubResource("CylinderShape3D_1bbog")
 
 [connection signal="area_entered" from="PotArea" to="." method="_on_pot_area_area_entered"]

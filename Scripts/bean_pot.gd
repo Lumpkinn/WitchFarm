@@ -18,8 +18,6 @@ func _on_pot_area_area_entered(_area: Area3D) -> void:
 		inPlantingRange.emit(Planted)
 	print("CanPlant")
 
-
-
 func _on_player_char_bean_planted() -> void:
 	interactable = false
 	#adding in plant as a child, make sure that it shows up properly (Namely, it sits uptop the pot)!!!

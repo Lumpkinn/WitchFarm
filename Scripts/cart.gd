@@ -8,3 +8,9 @@ func _ready() -> void:
 
 func _on_area_3d_area_entered(area: Area3D) -> void:
 	SellRadius.emit()
+
+
+func _on_player_char_beansold() -> void:
+	if Globals.beancount > 0:
+				Globals.beancount -= 1
+	print("Sold")

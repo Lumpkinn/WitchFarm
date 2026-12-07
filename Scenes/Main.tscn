@@ -1,10 +1,11 @@
 [gd_scene format=4 uid="uid://ce8ojyn4odlxg"]
 
+[ext_resource type="Script" uid="uid://xw7o0kruk8mn" path="res://Scenes/main.gd" id="1_50glp"]
 [ext_resource type="PackedScene" uid="uid://cyifpm83cylr4" path="res://Scenes/Bean.tscn" id="1_idj7w"]
 [ext_resource type="PackedScene" uid="uid://cwnbpd0r76rlh" path="res://Scenes/Player.tscn" id="1_r150o"]
 [ext_resource type="Script" uid="uid://dd58vsb6awb7n" path="res://Scenes/ui_elements.gd" id="2_jw32o"]
 [ext_resource type="PackedScene" uid="uid://dey40bif6kyxp" path="res://Scenes/BeanPot.tscn" id="2_kln2b"]
-[ext_resource type="PackedScene" uid="uid://c1g3pw160mq3l" path="res://greenhouse.tscn" id="2_v1gob"]
+[ext_resource type="PackedScene" uid="uid://c1g3pw160mq3l" path="res://Assets/Models/greenhouse.tscn" id="2_v1gob"]
 [ext_resource type="PackedScene" uid="uid://dok348f1mhqb2" path="res://Scenes/cart.tscn" id="5_pbw6q"]
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_v1gob"]
@@ -24,7 +25,19 @@ data = PackedVector3Array(-1.5658, -1, -1.5658, -2.2144, -1, 0, 0, -1, 0, -2.214
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_jw32o"]
 data = PackedVector3Array(-0.5, -0.5, 0.5, -0.5, -0.5, -0.5, -0.5, 0.5, -0.5, 0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5, 0.5, -0.5, 0.5, -0.5, -0.5, -0.5, -0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, -0.5, 0.5, 0.5, -0.5, -0.5, 0.5, -0.5, -0.5, 0.5, -0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0.5, -0.5, 0.5, -0.5, -0.5, -0.5, 0.5, 0.5, -0.5, 0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, -0.5, -0.5, 0.5, 0.5, -0.5, -0.5, 0.5, -0.5, 0.5, 0.5, 0.5, 0.5, 0.5, -0.5, -0.5, 0.5, 0.5, -0.5, -0.5, 0.5, -0.5, -0.5, 0.5, -0.5, 0.5, 0.5, -0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, -0.5, -0.5)
 
+[sub_resource type="ArrayMesh" id="ArrayMesh_50glp"]
+_surfaces = [{
+"aabb": AABB(-0.5, -0.5, -0.5, 1, 1, 1),
+"attribute_data": PackedByteArray("AACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/AACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/AACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/AACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/"),
+"format": 34359738391,
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 36,
+"vertex_data": PackedByteArray("AAAAvwAAAL8AAAA/AAAAvwAAAL8AAAC/AAAAvwAAAD8AAAC/AAAAPwAAAL8AAAC/AAAAvwAAAL8AAAC/AAAAvwAAAL8AAAA/AAAAvwAAAD8AAAC/AAAAvwAAAL8AAAC/AAAAPwAAAL8AAAC/AAAAvwAAAD8AAAC/AAAAvwAAAD8AAAA/AAAAvwAAAL8AAAA/AAAAvwAAAL8AAAA/AAAAvwAAAD8AAAA/AAAAPwAAAD8AAAA/AAAAPwAAAD8AAAA/AAAAvwAAAD8AAAA/AAAAvwAAAD8AAAC/AAAAvwAAAL8AAAA/AAAAPwAAAL8AAAA/AAAAPwAAAL8AAAC/AAAAPwAAAD8AAAA/AAAAPwAAAL8AAAA/AAAAvwAAAL8AAAA/AAAAPwAAAL8AAAC/AAAAPwAAAL8AAAA/AAAAPwAAAD8AAAA/AAAAPwAAAL8AAAC/AAAAPwAAAD8AAAC/AAAAvwAAAD8AAAC/AAAAvwAAAD8AAAC/AAAAPwAAAD8AAAC/AAAAPwAAAD8AAAA/AAAAPwAAAD8AAAA/AAAAPwAAAD8AAAC/AAAAPwAAAL8AAAC/AAD/f/9//n8AAP9//3/+fwAA/3//f/5//38AAP//AAD/fwAA//8AAP9/AAD//wAA/////wAA/z//////AAD/P/////8AAP8/AAD/f/9//n8AAP9//3/+fwAA/3//f/5//3//fwAA/z//f/9/AAD/P/9//38AAP8//3//////AAD/f/////8AAP9//////wAA/38AAP//AAD/fwAA//8AAP9/AAD//wAA/3//fwAA/z//f/9/AAD/P/9//38AAP8/////f/9//n////9//3/+f////3//f/5//////wAA/z//////AAD/P/////8AAP8//3//////AAD/f/////8AAP9//////wAA////f/9//n////9//3/+f////3//f/5/")
+}]
+
 [node name="Node3D" type="Node3D" unique_id=1717157460]
+script = ExtResource("1_50glp")
 
 [node name="UIElements" type="Control" parent="." unique_id=1117662757]
 layout_mode = 3
@@ -42,17 +55,16 @@ text = "Beans: "
 [node name="Envi" type="Node" parent="." unique_id=527380280]
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Envi" unique_id=1835144645]
-transform = Transform3D(18.820133, 0, 0, 0, 1, 0, 0, 0, 16.017054, 0, 0, 0)
 
 [node name="Greenhouse" parent="Envi/StaticBody3D" unique_id=86661879 instance=ExtResource("2_v1gob")]
-transform = Transform3D(0.7285222, 0, 0, 0, 15, 0, 0, 0, 0.68638414, 0, -5.6055984, 0)
+transform = Transform3D(19.601944, 0, 0, 0, 17.751156, 0, 0, 0, 19.601944, 0.06965637, -14.409563, 0.08788681)
 
 [node name="CSGBakedMeshInstance3D" type="MeshInstance3D" parent="Envi/StaticBody3D" unique_id=1418440580]
-transform = Transform3D(1.5587548, 0, 0, 0, 1, 0, 0, 0, 1.5587549, 0, 0, 0)
+transform = Transform3D(67.68275, 0, 0, 0, 1, 0, 0, 0, 67.68275, 0, 0, 0)
 mesh = SubResource("ArrayMesh_v1gob")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Envi/StaticBody3D" unique_id=638614206]
-transform = Transform3D(1.5587548, 0, 0, 0, 1, 0, 0, 0, 1.5587549, 0, 0, 0)
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Envi/StaticBody3D" unique_id=493778880]
+transform = Transform3D(67.68275, 0, 0, 0, 1, 0, 0, 0, 67.68275, 0, 0, 0)
 shape = SubResource("ConcavePolygonShape3D_v1gob")
 
 [node name="SpotLight3D" type="SpotLight3D" parent="Envi" unique_id=430653816]
@@ -69,23 +81,34 @@ spot_angle = 63.60927
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="Envi/SpotLight3D" unique_id=866768726]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.025133692, 5.2352133)
 
+[node name="Cameras" type="Node" parent="Envi" unique_id=1090754792]
+
+[node name="ViewingCams" type="Camera3D" parent="Envi/Cameras" unique_id=1672226944]
+transform = Transform3D(-0.14231214, 0.531354, -0.83511096, -0.16989474, 0.8180645, 0.54945976, 0.97513235, 0.22007574, -0.026146293, -69.50249, 63.553818, 0)
+fov = 74.6
+
+[node name="ViewingCams2" type="Camera3D" parent="Envi/Cameras" unique_id=1413206820]
+transform = Transform3D(1, 0, 0, 0, 0.95495194, 0.2967604, 0, -0.2967604, 0.95495194, 0, 45.57454, 87.39727)
+fov = 40.0
+
 [node name="PlayerChar" parent="." unique_id=938691187 instance=ExtResource("1_r150o")]
 transform = Transform3D(3.5, 0, 0, 0, 3.5, 0, 0, 0, 3.5, 0, 6.6912327, -3.431675)
 
 [node name="Cart" parent="." unique_id=1882602564 instance=ExtResource("5_pbw6q")]
-transform = Transform3D(0.9552293, 0, -0.29586655, 0, 1, 0, 0.29586655, 0, 0.9552293, -45.700497, 5.8924007, -4.773952)
+transform = Transform3D(0.1540263, 0, 0.98806673, 0, 1, 0, -0.98806673, 0, 0.1540263, -45.700497, 5.8924007, -4.773952)
 
 [node name="Pots" type="Node" parent="." unique_id=317052282]
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Pots" unique_id=944511623]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.009035, 25.843489)
 
-[node name="PotStands" type="CSGBox3D" parent="Pots/StaticBody3D" unique_id=1920640223]
+[node name="CSGBakedCollisionShape3D" type="CollisionShape3D" parent="Pots/StaticBody3D" unique_id=1164750477]
 transform = Transform3D(50, 0, 0, 0, 5.045, 0, 0, 0, 5.045, 0, 0, 0)
-
-[node name="CSGBakedCollisionShape3D" type="CollisionShape3D" parent="Pots/StaticBody3D" unique_id=1776537621]
-transform = Transform3D(1.0000004, 0, 0, 0, 1.0000002, 0, 0, 0, 1.0000002, 0, 0, 0)
 shape = SubResource("ConcavePolygonShape3D_jw32o")
+
+[node name="CSGBakedMeshInstance3D" type="MeshInstance3D" parent="Pots/StaticBody3D" unique_id=347714932]
+transform = Transform3D(50, 0, 0, 0, 5.045, 0, 0, 0, 5.045, 0, 0, 0)
+mesh = SubResource("ArrayMesh_50glp")
 
 [node name="BeanPots" parent="Pots" unique_id=2141590367 instance=ExtResource("2_kln2b")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 16.362488, 6.4921284, 26.042902)
@@ -97,7 +120,10 @@ visible = false
 [connection signal="BeanPlanted" from="PlayerChar" to="Pots/BeanPots" method="_on_player_char_bean_planted"]
 [connection signal="BeanPlanted" from="PlayerChar" to="Pots/BeanPots/CropArea" method="_on_player_char_bean_planted"]
 [connection signal="beanharvested" from="PlayerChar" to="Pots/BeanPots/CropArea" method="_on_player_char_beanharvested"]
+[connection signal="beansold" from="PlayerChar" to="Cart" method="_on_player_char_beansold"]
 [connection signal="SellRadius" from="Cart" to="PlayerChar" method="_on_cart_sell_radius"]
 [connection signal="inPlantingRange" from="Pots/BeanPots" to="PlayerChar" method="_on_bean_pots_in_planting_range"]
 [connection signal="inPlantingRange" from="Pots/BeanPots" to="Pots/BeanPots/CropArea" method="_on_bean_pots_in_planting_range"]
+[connection signal="CanGrow" from="Pots/BeanPots/CropArea" to="PlayerChar" method="_on_crop_area_can_grow"]
+[connection signal="fullyGrown" from="Pots/BeanPots/CropArea" to="PlayerChar" method="_on_crop_area_fully_grown"]
 [connection signal="inWateringDistance" from="Pots/BeanPots/CropArea" to="PlayerChar" method="_on_crop_area_in_watering_distance"]
