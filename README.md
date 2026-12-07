@@ -1,7 +1,7 @@
 <h1>IdleFarm</h1>
 
 <h2>General Info:</h2>
-	<p>This is a small game made for hack club's terra!</P>
+	<p>This is a small game made for Hack Club's Terra!</P>
 	<p>It's pretty bare-bones at the moment, but the basic gameplay loop is still there.</p>
 <h3>Controls:</h3>
 	<p>WASD/Arrow keys for movement, Space Bar to jump, E to interact, and Z to change cameras</p>
